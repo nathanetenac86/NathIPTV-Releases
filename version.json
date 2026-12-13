@@ -1,6 +1,6 @@
 ﻿{
-    "apkUrl":  "https://github.com/nathanetenac86/NathIPTV-Releases/releases/download/v1.0.2/NathIPTV-v1.0.2-vc3.apk",
-    "changelog":  "Home-triggered PiP for phones and tablets + in-app launch popup",
-    "versionCode":  3,
-    "versionName":  "1.0.2"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/nathanetenac86/NathIPTV-Releases/releases/download/v1.0.3/NathIPTV-v1.0.3-vc4.apk",
+  "changelog": "Video keeps playing in PiP on phones/tablets, and dragging PiP down closes the app instead of playing in the background"
 }
