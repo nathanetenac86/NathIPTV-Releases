@@ -1,6 +1,6 @@
 ﻿{
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/nathanetenac86/NathIPTV-Releases/releases/download/v1.0.1/NathIPTV-v1.0.1-vc2.apk",
-  "changelog": "Fast channel scrolling and in-app updater test build"
+    "apkUrl":  "https://github.com/nathanetenac86/NathIPTV-Releases/releases/download/v1.0.2/NathIPTV-v1.0.2-vc3.apk",
+    "changelog":  "Home-triggered PiP for phones and tablets + in-app launch popup",
+    "versionCode":  3,
+    "versionName":  "1.0.2"
 }
