@@ -24,12 +24,12 @@ Custom lightweight Kotlin & Jetpack Compose IPTV player built for Android phones
 | **Next / Previous Channel** | Swipe Left / Right | D-Pad Up / Down (or CH+ / CH-) | Next / Prev Track (Double-tap for fast scroll) |
 | **Show / Hide Now & Next HUD** | Single Tap | Center / Enter / OK | Play / Pause |
 | **Toggle Favorite** | Tap Heart icon on HUD | Hold Center / Enter (450ms) on HUD | — |
-| **Open / Close Channel Guide** | Tap edge handle or swipe | D-Pad Left / Menu / Guide | — |
+| **Open / Close Channel Guide** | Tap edge handle | D-Pad Left / Menu / Guide | — |
 | **Open Settings** | Tap Gear icon | D-Pad Right | — |
 | **Brightness / Volume** | Swipe Up / Down (Left / Right side) | Volume Keys | Volume Keys |
 
 ## Installation
-1. Go to [**Releases**](https://github.com/nathanetenac86/NathIPTV-Releases/releases/latest) and download the latest `NathIPTV-vX.X.X-vcX.apk`.
-2. Open the downloaded APK on your Android phone, Android TV, or Android car head unit.
+1. Go to [**Releases**](https://github.com/nathanetenac86/NathIPTV-Releases/releases/latest) and download the latest APK (e.g., `NathIPTV-v1.0.5-vc6.apk`).
+2. Open the downloaded APK on your Android phone, tablet, Android TV / Google TV, or Android car head unit.
 3. If prompted, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
-4. Future updates can be checked directly inside the app under **Settings**.
+4. Configure your playlist/server in **Settings**; future updates can also be checked directly from **Settings**.
