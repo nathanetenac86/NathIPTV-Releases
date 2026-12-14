@@ -16,3 +16,20 @@ Custom lightweight Kotlin & Jetpack Compose IPTV player built for Android phones
 - **D-Pad, Steering Wheel & Bluetooth Controls:** Full Android TV remote navigation, steering wheel channel buttons, and Bluetooth media controls (play/pause, next/previous, and double-tap fast channel scrolling).
 - **Portrait & Landscape Modes:** Adaptive layout supporting both Portrait (16:9 player with bottom channel guide) and Landscape (full-screen player with overlay drawer).
 - **Built-In GitHub Update Checker:** Check `NathIPTV-Releases` directly inside Settings for new APK updates.
+
+## Controls Reference
+
+| Action | Touch Screen | TV Remote (D-Pad) | Bluetooth / Steering Wheel |
+| :--- | :--- | :--- | :--- |
+| **Next / Previous Channel** | Swipe Left / Right | D-Pad Up / Down (or CH+ / CH-) | Next / Prev Track (Double-tap for fast scroll) |
+| **Show / Hide Now & Next HUD** | Single Tap | Center / Enter / OK | Play / Pause |
+| **Toggle Favorite** | Tap Heart icon on HUD | Hold Center / Enter (450ms) on HUD | — |
+| **Open / Close Channel Guide** | Tap edge handle or swipe | D-Pad Left / Menu / Guide | — |
+| **Open Settings** | Tap Gear icon | D-Pad Right | — |
+| **Brightness / Volume** | Swipe Up / Down (Left / Right side) | Volume Keys | Volume Keys |
+
+## Installation
+1. Go to [**Releases**](https://github.com/nathanetenac86/NathIPTV-Releases/releases/latest) and download the latest `NathIPTV-vX.X.X-vcX.apk`.
+2. Open the downloaded APK on your Android phone, Android TV, or Android car head unit.
+3. If prompted, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
+4. Future updates can be checked directly inside the app under **Settings**.
