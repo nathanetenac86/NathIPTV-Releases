@@ -1,6 +1,6 @@
-﻿{
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/nathanetenac86/NathIPTV-Releases/releases/download/v1.0.3/NathIPTV-v1.0.3-vc4.apk",
-  "changelog": "Video keeps playing in PiP on phones/tablets, and dragging PiP down closes the app instead of playing in the background"
+{
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/nathanetenac86/NathIPTV-Releases/releases/download/v1.0.4/NathIPTV-v1.0.4-vc5.apk",
+  "changelog": "Added Media3 audio focus handling (pauses background music automatically), Bluetooth media button controls (play/pause, next/prev, and double-tap fast scroll), and steering wheel / D-Pad fast channel scrolling"
 }
